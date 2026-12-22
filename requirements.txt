@@ -1,5 +1,5 @@
 boto==2.49.0
-docutils==0.19
+docutils==0.23.1
 lockfile==0.12.2
 prometheus-client==0.15.0
 python-daemon==2.3.1
